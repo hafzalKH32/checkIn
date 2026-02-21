@@ -1,0 +1,40 @@
+name: Checkby
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.8
+  flutter_bloc: ^9.1.1
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+  intl: ^0.20.2
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: "^0.14.4"  # ADD THIS LINE
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/  # This will include all files in the folder
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo.png"
+  # Optional adaptive icon settings:
+  # adaptive_icon_foreground: "assets/icons/adaptive_foreground.png"
+  # adaptive_icon_background: "#2A6BFF"
+  remove_alpha_ios: true

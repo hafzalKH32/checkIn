@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328962757383",
+    "project_id": "checkin-aeef2",
+    "storage_bucket": "checkin-aeef2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328962757383:android:13512213d81ad28ef0aba2",
+        "android_client_info": {
+          "package_name": "com.example.my_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwNGWrjf3f8EuMO3GjdmVK22ZjIUHkHv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
