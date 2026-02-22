@@ -1,17 +1,16 @@
 // lib/main.dart
-import 'package:Checkby/presentation/home_screen.dart';
-import 'package:Checkby/presentation/login_screen.dart';
-import 'package:Checkby/presentation/register_screen.dart';
-import 'package:Checkby/presentation/splash_screen.dart';
+import 'package:Checkby/presentation/auth_screen/login/login_screen.dart';
+import 'package:Checkby/presentation/auth_screen/register/register_screen.dart';
+import 'package:Checkby/presentation/home_screen/home_screen.dart';
+
+import 'package:Checkby/presentation/auth_screen/splash/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:provider/provider.dart';
 import 'package:flutter_bloc/flutter_bloc.dart'; // Add this import
 import 'bloc/auth_bloc/auth_bloc.dart';
 import 'core/theme/theme_provider.dart';
-// Import your auth bloc
-// Or if using cubit:
-// import 'cubit/auth_cubit.dart';
+
 
 
 void main() async {
